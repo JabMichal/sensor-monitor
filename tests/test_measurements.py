@@ -1,6 +1,8 @@
 import pytest
 from sensor_monitor.measurements import create_measurement
 
+
+
 @pytest.mark.parametrize(
     "temperature, voltage",
     [
