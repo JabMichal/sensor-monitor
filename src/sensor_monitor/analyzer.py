@@ -16,5 +16,6 @@ def analyze_measurements(
             "min_temperature": min_temperature,
             "max_temperature": max_temperature,
             "threshold_exceeded": threshold_exceeded}
+    
             
         

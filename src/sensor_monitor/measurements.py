@@ -5,3 +5,4 @@ def create_measurement(temperature: int | float, voltage: int | float) -> dict[s
     elif not isinstance(voltage, (int, float)):
         raise TypeError("Wrong voltage type")
     return {"temperature": temperature, "voltage": voltage}
+
